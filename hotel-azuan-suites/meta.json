@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "slug": "hotel-azuan-suites",
+  "titulo": "HOTEL AZUAN SUITES",
+  "destino": "cartagena",
+  "cloudinary": "hotel-azuan-suites",
+  "fotos": 36,
+  "video": false,
+  "portada": "trvely/hoteles/cartagena/hotel-azuan-suites/imagenes/hotel-azuan-suites_001",
+  "generado_por": "generar_galeria_r2.py (Claude)",
+  "generado": "2026-11-03"
+}
