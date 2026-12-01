@@ -1,0 +1,172 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMOTIONS BY HODELPA · Trvely</title>
+
+<style>*{box-sizing:border-box;margin:0;padding:0}@font-face{font-family:'Montserrat';src:url(https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/assets/marca_1.ttf) format('truetype');font-weight:800;font-display:swap}@font-face{font-family:'Montserrat';src:url(https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/assets/marca_2.ttf) format('truetype');font-weight:400;font-display:swap}@font-face{font-family:'Montserrat';src:url(https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/assets/marca_3.ttf) format('truetype');font-weight:700;font-display:swap}@font-face{font-family:'Extenda';src:url(https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/assets/marca_4.ttf) format('truetype');font-display:swap}@font-face{font-family:'WhiteStar';src:url(https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/assets/marca_5.otf) format('opentype');font-display:swap}
+  .lb{display:none;position:fixed;inset:0;background:rgba(10,5,8,.95);z-index:99;align-items:center;justify-content:center}
+  .lb img{max-width:92vw;max-height:84vh;border-radius:6px;box-shadow:0 10px 60px rgba(0,0,0,.6)}
+  .lb .x{position:absolute;top:14px;right:22px;color:#fff;font-size:40px;cursor:pointer;line-height:1}
+  .lb .nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:60px;cursor:pointer;user-select:none;padding:0 20px;opacity:.8}
+  .lb .prev{left:6px}.lb .next{right:6px}
+  .lb .idx{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-size:14px;letter-spacing:1px}
+
+    body{font-family:'Montserrat',sans-serif;background:#faf7f2;color:#1a1a1a}
+    .hero{height:100vh;min-height:560px;background:linear-gradient(rgba(20,5,12,.45),rgba(20,5,12,.6)),url('https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/hero/emotions-by-hodelpa-juan-dolio_001.jpg') center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:20px}
+    .hero .badge{background:#B41241;padding:7px 20px;border-radius:30px;font-size:12px;letter-spacing:3px;font-weight:700;margin-bottom:22px}
+    .hero h1{font-family:'Extenda','Montserrat',sans-serif;text-transform:uppercase;font-size:clamp(38px,7vw,86px);font-weight:400;line-height:1.05;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+    .hero p{font-family:'WhiteStar','Playfair Display',cursive;font-size:clamp(28px,4.5vw,52px);margin-top:14px;color:#F4E5D2}
+    .hero .scroll{margin-top:40px;font-size:13px;letter-spacing:2px;opacity:.85}
+    .cta{display:inline-block;margin-top:26px;background:#fff;color:#B41241;text-decoration:none;padding:14px 34px;border-radius:40px;font-weight:700;letter-spacing:1px;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+    .galwrap{max-width:1300px;margin:0 auto;padding:70px 16px}
+    .galwrap h2{text-align:center;font-family:'Montserrat',sans-serif;font-weight:800;color:#B41241;font-size:41px;line-height:1;margin-bottom:8px}
+    .galwrap .sub{text-align:center;color:#888;margin-bottom:36px;letter-spacing:1px}
+    .grid{column-count:4;column-gap:14px}@media(max-width:900px){.grid{column-count:2}}
+    .cel{break-inside:avoid;margin-bottom:14px;border-radius:14px;overflow:hidden;cursor:pointer;box-shadow:0 6px 22px rgba(0,0,0,.08)}
+    .cel img{width:100%;display:block;transition:transform .4s}.cel:hover img{transform:scale(1.07)}
+    .tvf{background:#B41241;font-family:'Montserrat',sans-serif;margin-top:50px}.tvf-top{max-width:1080px;margin:0 auto;padding:46px 26px;display:flex;gap:42px;align-items:center;flex-wrap:wrap}.tvf-logo{height:62px;filter:brightness(0) invert(1)}.tvf-txt{flex:1;min-width:300px;color:#f4e0e6;font-size:14px;line-height:1.75}.tvf-txt b{color:#fff;display:inline-block;margin-top:8px}.tvf-bar{background:rgba(0,0,0,.28)}.tvf-bar-in{max-width:1080px;margin:0 auto;padding:15px 26px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;color:#ecd4db;font-size:12px}.tvf-bar-in a{color:#ecd4db;text-decoration:none}.tvf-bar-in a:hover{color:#fff}/*TVF-CSS-START*/
+.tvf{
+  --tvf-bg-a:#870d31;
+  --tvf-bg-b:#B41241;
+  --tvf-bg-c:#640821;
+  --tvf-cream:#F4E5D2;
+  --tvf-soft:#F8EAF0;
+  --tvf-muted:#ECD2DA;
+  --tvf-flight-dur:17.5s;
+  --tvf-plane-w:48px;
+  --tvf-plane-h:13px;
+  --tvf-v-lock-w:48px;
+  --tvf-v-x:56%;
+  --tvf-v-y:51%;
+  position:relative;
+  overflow:hidden;
+  margin-top:64px;
+  font-family:'Montserrat',sans-serif;
+  background:
+    radial-gradient(circle at 16% 12%,rgba(255,255,255,.13),transparent 34%),
+    linear-gradient(135deg,var(--tvf-bg-a) 0%,var(--tvf-bg-b) 48%,var(--tvf-bg-c) 100%);
+  opacity:0;
+  transform:translateY(34px);
+  transition:opacity 1s ease,transform 1s ease;
+  isolation:isolate;
+}
+.tvf.tvf-in{opacity:1;transform:none}
+.tvf-dots{display:none}
+.tvf::before{display:none}.tvf::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(circle at 18% 0%,rgba(255,255,255,.14),transparent 58%)}
+@keyframes tvfFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-18px) rotate(6deg)}}
+.tvf-flight{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;opacity:.94;overflow:visible}
+.tvf-route{fill:none;stroke:var(--tvf-cream);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2 11;opacity:.74;filter:drop-shadow(0 0 8px rgba(244,229,210,.18))}
+.tvf-mask-line{fill:none;stroke:#fff;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.tvf-plane{offset-path:path('M80,258 C260,142 440,74 650,94 C900,118 1120,216 1042,258 C948,310 734,258 576,218 C430,178 430,146 560,146');offset-distance:0%;offset-rotate:auto;opacity:0;will-change:offset-distance,opacity;filter:drop-shadow(0 0 3px rgba(244,229,210,.55)) drop-shadow(0 0 8px rgba(244,229,210,.18))}
+.tvf-plane-glow{fill:rgba(244,229,210,.13)}
+.tvf-plane-img{opacity:.98;transform-box:fill-box;transform-origin:center}
+.tvf-origin,.tvf-destination{transform-box:fill-box;transform-origin:center}.tvf-origin{opacity:0}.tvf-destination{opacity:0}
+.tvf-top{position:relative;z-index:4;max-width:1120px;margin:0 auto;padding:66px 32px 44px;display:flex;gap:54px;align-items:center;flex-wrap:wrap}
+.tvf-logo-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.tvf-logo{height:160px;filter:brightness(0) invert(1) drop-shadow(0 8px 26px rgba(0,0,0,.4));position:relative;z-index:2}
+.tvf-logo-wrap::before{content:'';position:absolute;left:var(--tvf-v-x);top:var(--tvf-v-y);width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,rgba(244,229,210,.70) 0%,rgba(244,229,210,.34) 28%,rgba(244,229,210,0) 70%);filter:blur(3px);opacity:0;transform:translate(-50%,-50%) scale(.35);z-index:1;pointer-events:none}
+.tvf-logo-wrap::after{content:'';position:absolute;left:var(--tvf-v-x);top:var(--tvf-v-y);width:78px;height:28px;border-radius:999px;background:linear-gradient(90deg,rgba(244,229,210,0),rgba(244,229,210,.55),rgba(244,229,210,0));filter:blur(9px);opacity:0;transform:translate(-50%,-50%) rotate(-10deg) scale(.55);z-index:1;pointer-events:none}
+.tvf-v-wings{position:absolute;left:var(--tvf-v-x);top:var(--tvf-v-y);width:58px;height:30px;transform:translate(-50%,-50%);z-index:3;opacity:0;pointer-events:none}
+.tvf-v-wings i,.tvf-v-wings::before,.tvf-v-wings::after{content:'';position:absolute;left:50%;top:50%;height:2px;background:linear-gradient(90deg,rgba(244,229,210,0),rgba(244,229,210,.95),rgba(244,229,210,0));box-shadow:0 0 12px rgba(244,229,210,.9),0 0 26px rgba(244,229,210,.48);border-radius:999px;transform-origin:left center}
+.tvf-v-wings::before{width:36px;transform:rotate(-21deg)}
+.tvf-v-wings::after{width:36px;transform:rotate(21deg)}
+.tvf-v-wings i{width:24px;transform:translate(-12px,-1px);opacity:.72}
+.tvf-v-lock{position:absolute;left:var(--tvf-v-x);top:var(--tvf-v-y);width:var(--tvf-v-lock-w);height:auto;z-index:5;opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.84) rotate(-2deg);transform-origin:center;filter:drop-shadow(0 0 8px rgba(244,229,210,.85)) drop-shadow(0 0 20px rgba(244,229,210,.36))}
+.tvf.tvf-in .tvf-mask-line{animation:tvfDraw var(--tvf-flight-dur) cubic-bezier(.45,0,.18,1) forwards}.tvf.tvf-in .tvf-plane{animation:tvfFly var(--tvf-flight-dur) cubic-bezier(.45,0,.18,1) forwards}.tvf.tvf-in .tvf-origin{animation:tvfOrigin .55s ease-out .2s forwards}.tvf.tvf-in .tvf-destination{animation:tvfDestination 1.65s ease-out calc(var(--tvf-flight-dur) - .25s) forwards}.tvf.tvf-in .tvf-logo-wrap::before{animation:tvfLogoGlow 2.4s ease-out calc(var(--tvf-flight-dur) - .15s) forwards}.tvf.tvf-in .tvf-logo-wrap::after{animation:tvfWingAura 2.2s ease-out var(--tvf-flight-dur) forwards}.tvf.tvf-in .tvf-v-wings{animation:tvfWings 2.05s ease-out var(--tvf-flight-dur) forwards}.tvf.tvf-in .tvf-v-lock{animation:tvfVLock 2.85s cubic-bezier(.18,.9,.18,1) calc(var(--tvf-flight-dur) - .18s) forwards}
+@keyframes tvfDraw{to{stroke-dashoffset:0}}@keyframes tvfFly{0%{offset-distance:0%;opacity:0;transform:scale(1)}4%{opacity:1;transform:scale(1)}94%{opacity:1;transform:scale(1)}99%{opacity:1;transform:scale(1)}100%{offset-distance:100%;opacity:0;transform:scale(1)}}@keyframes tvfOrigin{from{opacity:0;transform:scale(0)}to{opacity:.9;transform:scale(1)}}@keyframes tvfDestination{0%{opacity:.65;transform:scale(.5)}100%{opacity:0;transform:scale(3.2)}}@keyframes tvfLogoGlow{0%{opacity:0;transform:translate(-50%,-50%) scale(.35)}24%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.55)}}@keyframes tvfWingAura{0%{opacity:0;transform:translate(-50%,-50%) rotate(-10deg) scale(.55)}26%{opacity:.85;transform:translate(-50%,-50%) rotate(-10deg) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) rotate(-10deg) scale(1.25)}}@keyframes tvfWings{0%{opacity:0;filter:blur(8px);transform:translate(-50%,-50%) scale(.52)}20%{opacity:.76;filter:blur(0);transform:translate(-50%,-50%) scale(.86)}100%{opacity:0;filter:blur(6px);transform:translate(-50%,-50%) scale(1.02)}}@keyframes tvfVLock{0%{opacity:0;transform:translate(-50%,-50%) scale(.96) rotate(-1deg)}14%{opacity:.95;transform:translate(-50%,-50%) scale(1.025) rotate(.7deg)}30%{opacity:.96;transform:translate(-50%,-50%) scale(.995) rotate(-.25deg)}48%{opacity:.92;transform:translate(-50%,-50%) scale(1) rotate(0deg)}76%{opacity:.70;transform:translate(-50%,-50%) scale(1) rotate(0deg)}100%{opacity:0;transform:translate(-50%,-50%) scale(.98) rotate(0deg)}}
+.tvf-txt{flex:1;min-width:300px;color:#f8eaf0;font-size:15px;line-height:1.9}.tvf-txt b{display:inline-block;margin-top:14px;color:#fff;font-weight:800;font-size:19px;letter-spacing:.5px}.tvf-sep{position:relative;z-index:4;max-width:1120px;margin:0 auto;height:0;border-top:2px dashed rgba(244,229,210,.55)}.tvf-bar{position:relative;z-index:4;background:rgba(0,0,0,.22)}.tvf-bar-in{max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;color:#ecd2da;font-size:12.5px;letter-spacing:.3px}.tvf-bar-in a{color:#f4e5d2;text-decoration:none;position:relative;padding-bottom:2px}.tvf-bar-in a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1.5px;background:#f4e5d2;transition:width .3s ease}.tvf-bar-in a:hover::after{width:100%}
+@media(max-width:760px){.tvf-flight{opacity:.54}.tvf-top{padding:52px 26px 38px;gap:34px}.tvf-logo{height:126px}.tvf-logo-wrap::before,.tvf-logo-wrap::after,.tvf-v-wings,.tvf-v-lock{left:var(--tvf-v-x);top:var(--tvf-v-y)}.tvf-txt{font-size:14px;min-width:240px}.tvf-txt b{font-size:17px}.tvf-bar-in{padding:18px 26px}}
+@media(prefers-reduced-motion:reduce){.tvf{opacity:1;transform:none}.tvf *,.tvf::before,.tvf::after{animation:none!important;transition:none!important}.tvf-mask-line{stroke-dashoffset:0}.tvf-plane{display:none}.tvf-origin{opacity:.9}.tvf-destination{display:none}}
+/*TVF-CSS-END*//*TVF-FX-START*/.tvf{isolation:isolate}.tvf-grain{position:absolute;inset:0;z-index:5;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:160px 160px}.tvf-shine{position:absolute;top:0;left:-35%;width:28%;height:100%;z-index:5;pointer-events:none;background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.16) 50%,transparent 100%);transform:skewX(-12deg);animation:tvfSweep 7s ease-in-out infinite}@keyframes tvfSweep{0%{left:-35%}55%,100%{left:135%}}/*TVF-FX-END*/</style><link rel="canonical" href="https://galerias.trvely.com.co/emotions-by-hodelpa-juan-dolio/"><meta name="description" content="Conoce Emotions by HODELPA Juan Dolio: playa, piscinas, habitaciones y restaurantes en la vitrina TRVELY."></head><body>
+<div class="hero"><div class="badge">TRVELY · JUAN DOLIO</div><h1>EMOTIONS BY HODELPA</h1>
+    <p>Vive cada rincón antes de viajar</p><div class="scroll">▾ Desliza para ver la galería</div></div>
+    <div class="galwrap"><h2>Galería</h2><div class="sub">24 momentos · toca cualquiera para verla en grande</div>
+    <p style="max-width:780px;margin:0 auto 28px;text-align:center;line-height:1.7;font-size:14px">Juan Dolio, República Dominicana. Fotografías de distintas áreas y categorías del hotel. La habitación y los servicios incluidos corresponden al plan contratado.</p><div class="grid"><div class="cel" onclick="LB.open(0)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_001.jpg" alt="Playa de Juan Dolio"></div><div class="cel" onclick="LB.open(1)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_002.jpg" alt="Piscina del hotel"></div><div class="cel" onclick="LB.open(2)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_003.jpg" alt="Restaurante"></div><div class="cel" onclick="LB.open(3)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_004.jpg" alt="Habitación de referencia"></div><div class="cel" onclick="LB.open(4)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_005.jpg" alt="Actividades en la playa"></div><div class="cel" onclick="LB.open(5)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_006.jpg" alt="Terraza de habitación"></div><div class="cel" onclick="LB.open(6)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_007.jpg" alt="Gimnasio"></div><div class="cel" onclick="LB.open(7)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_008.jpg" alt="Restaurante"></div><div class="cel" onclick="LB.open(8)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_009.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(9)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_010.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(10)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_011.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(11)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_012.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(12)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_013.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(13)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_014.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(14)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_015.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(15)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_016.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(16)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_017.jpg" alt="Habitaciones con acceso a piscina"></div><div class="cel" onclick="LB.open(17)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_018.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(18)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_019.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(19)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_020.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(20)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_021.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(21)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_022.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(22)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_023.jpg" alt="Emotions by HODELPA Juan Dolio · fotografía del hotel"></div><div class="cel" onclick="LB.open(23)"><img loading="lazy" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/thumb/emotions-by-hodelpa-juan-dolio_024.jpg" alt="Escenario de entretenimiento"></div></div></div>
+
+
+<!--TVF-START-->
+<footer class="tvf"><!--TVF-FX-HTML--><div class="tvf-grain"></div><div class="tvf-shine"></div>
+  <div class="tvf-dots" id="tvfDots"></div>
+
+  <svg class="tvf-flight" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <mask id="tvfReveal" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="320">
+        <rect width="1200" height="320" fill="#000"></rect>
+        <path class="tvf-mask-line" pathLength="1" d="M80,258 C260,142 440,74 650,94 C900,118 1120,216 1042,258 C948,310 734,258 576,218 C430,178 430,146 560,146"></path>
+      </mask>
+    </defs>
+
+    <circle class="tvf-origin" cx="80" cy="258" r="3.5" fill="var(--tvf-cream)"></circle>
+    <path class="tvf-route" mask="url(#tvfReveal)" d="M80,258 C260,142 440,74 650,94 C900,118 1120,216 1042,258 C948,310 734,258 576,218 C430,178 430,146 560,146"></path>
+    <circle class="tvf-destination" cx="170" cy="132" r="5" fill="none" stroke="var(--tvf-cream)" stroke-width="1.7"></circle>
+
+    <g class="tvf-plane">
+      <circle class="tvf-plane-glow" cx="0" cy="0" r="8"></circle>
+      <!-- Avión ganador Trvely: escala exacta pequeña; sale del mismo tamaño en el que debe encajar con la V de trvely -->
+      <image class="tvf-plane-img" href="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/assets/marca_6.png" x="-24" y="-6.5" width="48" height="13" preserveAspectRatio="xMidYMid meet"></image>
+    </g>
+  </svg>
+
+  <div class="tvf-top">
+    <span class="tvf-logo-wrap">
+      <img class="tvf-logo" src="https://media.trvely.com.co/logos/horizontal/hv1.svg" alt="Trvely">
+      <img class="tvf-v-lock" src="https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/assets/marca_7.png" alt="" aria-hidden="true">
+      <span class="tvf-v-wings" aria-hidden="true"><i></i></span>
+    </span>
+    <p class="tvf-txt">Viajar con Trvely es elegir recuerdos que duran para siempre. No se trata solo de llegar a un destino, sino de vivir la magia del camino y regresar con historias que contar.<br><b>Viaja fácil, viaja Trvely.</b></p>
+  </div>
+
+  <div class="tvf-sep"></div>
+  <div class="tvf-bar"><div class="tvf-bar-in"><span>© 2026 Trvely SAS · Todos los derechos reservados.</span><span><a href="https://trvely.com.co/politicas-de-privacidad-trvely/" target="_blank">Política de privacidad</a> &nbsp;·&nbsp; <a href="https://galerias.trvely.com.co/">Vitrina TRVELY</a></span></div></div>
+</footer>
+<script>(function(){
+  var f=document.querySelector(".tvf");
+  if(!f)return;
+  var started=false;
+  function alignFlight(){
+    var svg=f.querySelector(".tvf-flight"), logo=f.querySelector(".tvf-logo");
+    if(!svg||!logo||!svg.getScreenCTM)return;
+    var lr=logo.getBoundingClientRect();
+    /* Punto de encaje: letra V del wordmark trvely. Ajustable: 0.56 horizontal / 0.51 vertical. Avión +2 a la derecha. */
+    var screenX=lr.left+(lr.width*.56);
+    var screenY=lr.top+(lr.height*.51);
+    var pt=svg.createSVGPoint();
+    pt.x=screenX; pt.y=screenY;
+    var local=pt.matrixTransform(svg.getScreenCTM().inverse());
+    var tx=Math.round(local.x*10)/10, ty=Math.round(local.y*10)/10;
+    var c1x=Math.max(90,tx-150), c2x=Math.max(90,tx-70);
+    var d="M80,258 C260,142 440,74 650,94 C900,118 1120,216 1042,258 C948,310 734,258 576,218 C"+c1x+","+(ty+34)+" "+c2x+","+ty+" "+tx+","+ty;
+    var mask=f.querySelector(".tvf-mask-line"), route=f.querySelector(".tvf-route"), dest=f.querySelector(".tvf-destination"), plane=f.querySelector(".tvf-plane");
+    if(mask)mask.setAttribute("d",d);
+    if(route)route.setAttribute("d",d);
+    if(dest){dest.setAttribute("cx",tx);dest.setAttribute("cy",ty);}
+    if(plane)plane.style.offsetPath="path('"+d+"')";
+  }
+  function play(){if(started)return;alignFlight();started=true;f.classList.add("tvf-in");}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(x){if(x.isIntersecting){play();io.disconnect();}});},{threshold:.15});
+  io.observe(f);
+  window.addEventListener("resize",function(){if(!started)alignFlight();},{passive:true});
+  window.addEventListener("load",alignFlight,{once:true});
+  alignFlight();
+})();</script>
+<!--TVF-END-->
+<div class="lb" id="lb">
+  <span class="x" onclick="LB.close()">&times;</span>
+  <span class="nav prev" onclick="event.stopPropagation();LB.nav(-1)">&#8249;</span>
+  <img id="lbimg" alt="">
+  <span class="nav next" onclick="event.stopPropagation();LB.nav(1)">&#8250;</span>
+  <div class="idx" id="lbidx"></div>
+</div>
+<script>
+  const F=["https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_001.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_002.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_003.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_004.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_005.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_006.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_007.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_008.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_009.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_010.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_011.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_012.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_013.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_014.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_015.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_016.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_017.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_018.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_019.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_020.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_021.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_022.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_023.jpg","https://media.trvely.com.co/hoteles/juan-dolio/emotions-by-hodelpa-juan-dolio/full/emotions-by-hodelpa-juan-dolio_024.jpg"];
+  const LB={i:0,
+    open(i){this.i=i;this.show();document.getElementById('lb').style.display='flex';document.body.style.overflow='hidden';},
+    close(){document.getElementById('lb').style.display='none';document.body.style.overflow='';},
+    nav(d){this.i=(this.i+d+F.length)%F.length;this.show();},
+    show(){document.getElementById('lbimg').src=F[this.i];document.getElementById('lbidx').textContent=(this.i+1)+' / '+F.length;}};
+  document.getElementById('lb').addEventListener('click',e=>{if(e.target.id==='lb')LB.close();});
+  document.addEventListener('keydown',e=>{if(document.getElementById('lb').style.display!=='flex')return;
+    if(e.key==='Escape')LB.close();if(e.key==='ArrowRight')LB.nav(1);if(e.key==='ArrowLeft')LB.nav(-1);});
+  let x0=null;const lb=document.getElementById('lb');
+  lb.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+  lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>45)LB.nav(dx<0?1:-1);x0=null;},{passive:true});
+</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6c26012f2d8541e88651945942d51d8b"}'></script><!-- End Cloudflare Web Analytics --></body></html>
