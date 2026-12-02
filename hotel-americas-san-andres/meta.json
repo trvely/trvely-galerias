@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "slug": "hotel-americas-san-andres",
+  "titulo": "Hotel Américas San Andrés",
+  "destino": "san-andres",
+  "cloudinary": "hotel-americas-san-andres",
+  "fotos": 8,
+  "video": false,
+  "portada": "trvely/hoteles/san-andres/hotel-americas-san-andres/imagenes/hotel-americas-san-andres_001",
+  "generado_por": "generar_galeria_r2.py + meta manual",
+  "generado": "2026-12-01"
+}
