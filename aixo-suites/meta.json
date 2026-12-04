@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "slug": "aixo-suites",
+  "titulo": "AIXO SUITES BY GH SUITES",
+  "destino": "cartagena",
+  "cloudinary": "aixo-suites",
+  "fotos": 73,
+  "video": false,
+  "portada": "trvely/hoteles/cartagena/aixo-suites/imagenes/aixo-suites_001",
+  "generado_por": "generar_galeria_r2.py + meta manual",
+  "generado": "2026-12-03"
+}
